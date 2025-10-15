@@ -1,4 +1,4 @@
-package com.arka.back_arka_core;
+package com.arka;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
